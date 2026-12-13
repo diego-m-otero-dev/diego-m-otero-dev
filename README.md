@@ -1,24 +1,24 @@
-# Hola, soy Diego 👋
+# Hi, I'm Diego 👋
 
-**Senior Fullstack & AI Engineer** con más de 11 años construyendo sistemas en producción. Vivo en Cali, Colombia (UTC-5) y trabajo en remoto.
+**Senior Fullstack & AI Engineer** with 11+ years of experience building production systems. Based in Cali, Colombia (UTC-5), working remotely.
 
-Hoy diseño e implemento **agentes de IA conversacionales** (multiagente, RAG) que atienden miles de conversaciones al día, respaldados por APIs y procesamiento asíncrono.
+Today I design and build **conversational AI agents** (multi-agent, RAG) that handle thousands of conversations a day, backed by APIs and asynchronous processing.
 
 ## Stack
 
 - **Backend:** Node.js · NestJS · TypeScript · Python (FastAPI) · PHP (Laravel)
-- **IA:** LangChain · LangGraph · RAG · PGVector · LLMs en producción
+- **AI:** LangChain · LangGraph · RAG · PGVector · LLMs in production
 - **Frontend:** Next.js · React · TailwindCSS · shadcn/ui
-- **Datos y colas:** MongoDB · PostgreSQL · MySQL · Redis · BullMQ · SQS
-- **Infraestructura:** Docker · Nginx · AWS (SQS, CloudWatch) · Sentry
+- **Data & queues:** MongoDB · PostgreSQL · MySQL · Redis · BullMQ · SQS
+- **Infrastructure:** Docker · Nginx · AWS (SQS, CloudWatch) · Sentry
 
-## Proyectos destacados
+## Featured projects
 
-| Proyecto | Qué muestra |
+| Project | What it shows |
 | --- | --- |
-| [nestjs-mongo-api](https://github.com/diego-m-otero-dev/nestjs-mongo-api) | API REST con NestJS, TypeScript y MongoDB: JWT, colas con BullMQ, Swagger y Docker |
+| [nestjs-mongo-api](https://github.com/diego-m-otero-dev/nestjs-mongo-api) | REST API with NestJS, TypeScript and MongoDB: JWT auth, BullMQ queues, Swagger and Docker |
 
-## Contacto
+## Contact
 
 - LinkedIn: [diego-m-otero](https://www.linkedin.com/in/diego-m-otero/)
-- Correo: babelsolo@gmail.com
+- Email: babelsolo@gmail.com
